@@ -155,6 +155,10 @@ author:
 # Site Footer
 footer:
   links:
+    - label: "X"
+      icon: "fab fa-x-twitter"
+      url: "https://x.com/VandadDavoodnia"
+
 #    - label: "Twitter"
 #      icon: "fab fa-fw fa-twitter-square"
 #      # url:
