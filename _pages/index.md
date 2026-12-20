@@ -11,27 +11,16 @@ redirect_from:
   - /about.md
 classes: wide
 disallow_robots: False # disallow robots
-description: "Find out more about Vandad Davoodnia (Ph.D.) on his personal website. An enthusiastic machine learning scientist fascinated by natural language processing, computer vision, and their applications for virtual worlds."
+description: "Vandad Davoodnia (Ph.D.), Applied Machine Learning Scientist II at TD working on GenAI for model governance. Research background in human pose estimation from pressure and vision."
 ---
 
 
 
-I am a machine learning Ph.D. graduate 
-from the [Human-Centered Artificial Intelligence and Interactive Machines Laboratory (Aiim Lab)](https://www.aiimlab.com/) at 
-[Queen's University](https://www.queensu.ca/). My most recent work lies 
-in the intersection of NLP and 3D human pose estimation from cameras and pressure sensors. During my studies, 
-I have worked on developing deep-learning methods for pose estimation in smart environments using ubiquitous sensors. 
-I recently finished my internship at [LaForge](https://www.ubisoft.com/en-us/studio/laforge) in [Ubisoft Toronto Inc.](https://toronto.ubisoft.com/), 
-designing, developing, and deploying 
-a markerless motion capture application, resulting in fast and accurate prototyping in 
-outdoor environments. Our research in multi-view pose estimation pushed the academic state of the art and performed 
-similarly to industrial competitors.  
+I am an Applied Machine Learning Scientist II at [TD](https://www.td.com/) in Toronto. I work on generative AI for model governance, including the AI-Enabled Model Lifecycle (MLC) initiative, which I helped design and deliver from proof of concept to soft launch. My work at the bank covers agentic solution design, Model Development Report (MDR) authoring and evaluation, and the architecture and deployment patterns that take GenAI from experimentation into production in a regulated environment. I also work on the data science side, including causal inference, multi-touch attribution, and marketing analytics.
 
-Before my Ph.D., I gained diverse experience working at the [Brain Engineering Research Center](https://braineng.scs.ipm.ac.ir/), 
-[IPM](https://ipm.ir/ipmic.jsp), while completing my B.Sc. from [Sharif University of Technology](https://en.sharif.edu/), Iran. 
-As a software developer, I collaborated with teams of engineers and international research groups 
-to create mobile and desktop applications using Python, Matlab, Java, and C++. Furthermore, as a research scientist, 
-I published several papers and gained valuable experience in signal processing, data science, and statistics.
+Before TD, I finished my Ph.D. in Electrical and Computer Engineering at [Queen's University](https://www.queensu.ca/), in the [Human-Centered Artificial Intelligence and Interactive Machines Laboratory (Aiim Lab)](https://www.aiimlab.com/), supervised by Prof. Ali Etemad. My research was about estimating human pose from whatever sensor is at hand: pressure-sensing beds and carpets when cameras cannot be used, and cameras when they can. During my internship at [LaForge](https://www.ubisoft.com/en-us/studio/laforge) in [Ubisoft Toronto](https://toronto.ubisoft.com/), I designed, developed, and deployed a markerless motion capture application for fast and accurate prototyping in outdoor environments. Our research in multi-view pose estimation pushed the academic state of the art and performed similarly to industrial competitors, and it produced two ECCV 2024 papers.
+
+Before my Ph.D., I completed my B.Sc. from [Sharif University of Technology](https://en.sharif.edu/), Iran, while working at the [Brain Engineering Research Center](https://braineng.scs.ipm.ac.ir/), [IPM](https://ipm.ir/ipmic.jsp). As a software developer, I collaborated with teams of engineers and international research groups to create mobile and desktop applications using Python, Matlab, Java, and C++. As a research scientist, I published several papers and gained valuable experience in signal processing, data science, and statistics.
 
 <!-- Temporarily hidden at Vandad's request (2026-10-10); un-comment to restore
 <p class="about-me-job">
@@ -53,6 +42,18 @@ and interests, such as research, data science, or AI engineering positions.
     <table id="table2" class="news" cellspacing="0" style="width:100%;border-spacing:0 1px;border-collapse:separate;margin-right:auto;margin-left:auto;overflow:hidden;">
     <tbody>
         <tr>
+            <td width="12%"><span class="date-cell">Nov '26</span></td>
+            <td width="90%">Received the <strong>Legendary Employee Award</strong> at TD for my contributions to the AI-Enabled Model Lifecycle (MLC) project.</td>
+        </tr>
+        <tr>
+            <td width="12%"><span class="date-cell">Oct '26</span></td>
+            <td width="90%">The MLC tools I helped design and deliver at TD reached the AI2 AIML soft launch milestone.</td>
+        </tr>
+        <tr>
+            <td width="12%"><span class="date-cell">Oct '25</span></td>
+            <td width="90%">Joined <a href="https://www.td.com/">TD</a> as an Artificial Intelligence Researcher / Applied Machine Learning Scientist II, working on GenAI for model governance.</td>
+        </tr>
+        <tr>
             <td width="12%"><span class="date-cell">July '24</span></td>
             <td width="90%">Our <a href="https://doi.org/10.48550/arXiv.2404.14634">paper</a> on human pose estimation with cross-view and temporal cues has been accepted to ECCV 2024.</td>
         </tr>
@@ -62,11 +63,11 @@ and interests, such as research, data science, or AI engineering positions.
         </tr>
         <tr>
             <td width="12%"><span class="date-cell">Apr '24</span></td>
-            <td width="90%">Check out our new <a href="https://doi.org/10.48550/arXiv.2404.14634">paper</a> on 3D human keypoint estimation estimation.</td>
+            <td width="90%">Check out our new <a href="https://doi.org/10.48550/arXiv.2404.14634">paper</a> on 3D human keypoint estimation.</td>
         </tr>
         <tr>
             <td width="12%"><span class="date-cell">Apr '24</span></td>
-            <td width="90%">Check out our new <a href="https://doi.org/10.48550/arXiv.2404.12625">paper</a> on 3D human body shape and pose estimation estimation.</td>
+            <td width="90%">Check out our new <a href="https://doi.org/10.48550/arXiv.2404.12625">paper</a> on 3D human body shape and pose estimation.</td>
         </tr>
         <tr class="paper-info">
             <td width="12%"><span class="date-cell">May '23</span></td>

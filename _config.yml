@@ -117,7 +117,7 @@ analytics:
 author:
   name             : "Vandad Davoodnia"
   avatar           : "assets/images/VandadDavoodnia.jpeg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Enthusiastic machine learning scientist fascinated by natural language processing, computer vision, and their applications for virtual worlds."
+  bio              : "Applied Machine Learning Scientist II at TD, working on GenAI for model governance. Ph.D. in human pose estimation from pressure and vision."
   location         : "Toronto, Canada"
   email            :
   links:
@@ -142,6 +142,9 @@ author:
     - label: "LinkedIn"
       icon: "fab fa-linkedin-in"
       url: "https://www.linkedin.com/in/vandad-davoodnia/"
+    - label: "X"
+      icon: "fab fa-x-twitter"
+      url: "https://x.com/VandadDavoodnia"
     - label: "Google Scholar"
       icon: "fab fa-google-scholar"
       url: "https://scholar.google.com/citations?user=beBqHPMAAAAJ&hl=en"
