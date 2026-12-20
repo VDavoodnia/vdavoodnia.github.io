@@ -32,6 +32,13 @@
 - title: Experience
   type: time_table
   contents:
+    - title: Artificial Intelligence Researcher / Applied ML Scientist II
+      department: TD
+      year: 2025-Present
+      location: Toronto, Canada
+    - title: AI Trainer & Content Reviewer
+      department: Outlier (Freelance)
+      year: 2024-2025
     - title: Ph.D. Research Assistant
       department: ECE Department, Queen’s University
       year: 2018-2024
@@ -72,6 +79,8 @@
 - title: Honors and Awards
   type: time_table
   contents:
+    - year: 2026
+      title: <span style='font-size:normal;'> <i class="fa-solid fa-circle-dot"></i> Legendary Employee Award, TD (for contributions to the MLC project)</span>
     - year: 2023
       title: <span style='font-size:normal;'> <i class="fa-solid fa-circle-dot"></i> Mitacs Accelerate Fellowship Award</span>
     - title: <span style='font-size:normal;'> <i class="fa-solid fa-circle-dot"></i> Best Reviewer at AAAI R2HCAI Workshop</span>
