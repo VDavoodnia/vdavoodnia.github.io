@@ -117,7 +117,7 @@ analytics:
 author:
   name             : "Vandad Davoodnia"
   avatar           : "assets/images/VandadDavoodnia.jpeg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Applied Machine Learning Scientist II at TD, working on GenAI for model governance. Ph.D. in human pose estimation from pressure and vision."
+  bio              : "Applied Machine Learning Scientist II at TD, working on GenAI for model governance and marketing. Ph.D. in human pose estimation from pressure and vision."
   location         : "Toronto, Canada"
   email            :
   links:

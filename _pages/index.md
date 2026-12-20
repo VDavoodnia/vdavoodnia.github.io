@@ -11,12 +11,12 @@ redirect_from:
   - /about.md
 classes: wide
 disallow_robots: False # disallow robots
-description: "Vandad Davoodnia (Ph.D.), Applied Machine Learning Scientist II at TD working on GenAI for model governance. Research background in human pose estimation from pressure and vision."
+description: "Vandad Davoodnia (Ph.D.), Applied Machine Learning Scientist II at TD working on GenAI for model governance and marketing. Research background in human pose estimation from pressure and vision."
 ---
 
 
 
-I am an Applied Machine Learning Scientist II at [TD](https://www.td.com/) in Toronto. I work on generative AI for model governance, including the AI-Enabled Model Lifecycle (MLC) initiative, which I helped design and deliver from proof of concept to soft launch. My work at the bank covers agentic solution design, Model Development Report (MDR) authoring and evaluation, and the architecture and deployment patterns that take GenAI from experimentation into production in a regulated environment. I also work on the data science side, including causal inference, multi-touch attribution, and marketing analytics.
+I am an Applied Machine Learning Scientist II at [TD](https://www.td.com/) in Toronto. I work on generative AI for model governance and marketing, including the AI-Enabled Model Lifecycle (MLC) initiative, which I helped design and deliver from proof of concept to soft launch. My work at the bank covers agentic solution design, Model Development Report (MDR) authoring and evaluation, and the architecture and deployment patterns that take GenAI from experimentation into production in a regulated environment. I also work on the data science side, including causal inference, multi-touch attribution, and marketing analytics.
 
 Before TD, I finished my Ph.D. in Electrical and Computer Engineering at [Queen's University](https://www.queensu.ca/), in the [Human-Centered Artificial Intelligence and Interactive Machines Laboratory (Aiim Lab)](https://www.aiimlab.com/), supervised by Prof. Ali Etemad. My research was about estimating human pose from whatever sensor is at hand: pressure-sensing beds and carpets when cameras cannot be used, and cameras when they can. During my internship at [LaForge](https://www.ubisoft.com/en-us/studio/laforge) in [Ubisoft Toronto](https://toronto.ubisoft.com/), I designed, developed, and deployed a markerless motion capture application for fast and accurate prototyping in outdoor environments. Our research in multi-view pose estimation pushed the academic state of the art and performed similarly to industrial competitors, and it produced two ECCV 2024 papers.
 
@@ -47,11 +47,11 @@ and interests, such as research, data science, or AI engineering positions.
         </tr>
         <tr>
             <td width="12%"><span class="date-cell">Oct '26</span></td>
-            <td width="90%">The MLC tools I helped design and deliver at TD reached the AI2 AIML soft launch milestone.</td>
+            <td width="90%">At TD, I led the technical development, design included, of the MLC authoring tools and core libraries, taking them from initial proof of concept to the AI2 AIML soft launch.</td>
         </tr>
         <tr>
             <td width="12%"><span class="date-cell">Oct '25</span></td>
-            <td width="90%">Joined <a href="https://www.td.com/">TD</a> as an Artificial Intelligence Researcher / Applied Machine Learning Scientist II, working on GenAI for model governance.</td>
+            <td width="90%">Joined <a href="https://www.td.com/">TD</a> as an Artificial Intelligence Researcher / Applied Machine Learning Scientist II, working on GenAI for model governance and marketing.</td>
         </tr>
         <tr>
             <td width="12%"><span class="date-cell">July '24</span></td>
